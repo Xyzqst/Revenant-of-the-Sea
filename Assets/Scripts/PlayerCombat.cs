@@ -81,8 +81,6 @@ public class PlayerCombat : MonoBehaviour
       // Get the PlayerMovement component so the player's last movement direction can be updated to match the attack direction in the later code.
     PlayerMovement lastmove = GetComponent<PlayerMovement>();
 
-
-
     //the basic logic of my combat script is that when the player clciks on the scrren , it has a X and Y value which can be positive or negtaive .
     //Finding and comparing  the value of which axis is larger helps me run my attack script in the 4 different direction 
     //This is because when the player clicks on either up or right , it will be a positive value , and the down and left would be a negative vali.

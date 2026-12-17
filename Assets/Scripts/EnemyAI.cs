@@ -14,8 +14,6 @@ public class EnemyAI : MonoBehaviour
 
     public LayerMask playerLayer;
 
-
-    
     public int damage = 1;
 
 
